@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+==========================================================
+[대상 경로] app/src/main/res/layout/activity_main.xml
+FUNCTION NO : PHASE-9001
+
+기능 설명 :
+실입력 연동 화면. 상단 = S-Pen 입력 영역(PenInputView),
+하단 = 계산 결과(φ/κ/τ) 텍스트. 세로 분할.
+==========================================================
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:background="#ECEFF1"
+        android:textStyle="bold"
+        android:textSize="13sp"
+        android:text="S-Pen을 화면 위로 가져가 도형을 그리세요 (호버→접촉→호버)" />
+
+    <com.phase3d.input.PenInputView
+        android:id="@+id/penInput"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="8dp"
+        android:background="#FAFAFA">
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textSize="11sp"
+            android:textColor="#000000"
+            android:text="결과 대기 중..." />
+
+    </ScrollView>
+
+    <Button
+        android:id="@+id/clearButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="지우기 (Clear)" />
+
+</LinearLayout>

@@ -1,0 +1,16 @@
+# Rust 빌드 결과물 (용량 큼, 제외)
+target/
+**/target/
+
+# 안드로이드 빌드 결과물
+*.apk
+build/
+.gradle/
+local.properties
+
+# 기타
+*.log
+.DS_Store
+
+git config user.name "JamesKIMSTI"
+git config user.email "jameswgkim@gmail.com"

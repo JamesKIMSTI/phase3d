@@ -1,0 +1,20 @@
+# ==========================================================
+# phase3d 계산 엔진 — Rust 이식
+# 순수 라이브러리, 의존성 0, std만 사용, unsafe 없음.
+# Kotlin/C++ 엔진과 동일 알고리즘. 검증값 대조는 tests/ 에서.
+# ==========================================================
+[package]
+name = "phase3d"
+version = "1.0.0"
+edition = "2021"
+description = "Phase 3D signature engine: stable derivatives, phase, curvature, torsion"
+
+[lib]
+name = "phase3d"
+path = "src/lib.rs"
+
+# 의존성 없음 (std만). Kotlin/C++판과 동일하게 외부 크레이트 0.
+[dependencies]
+
+[profile.release]
+opt-level = 3

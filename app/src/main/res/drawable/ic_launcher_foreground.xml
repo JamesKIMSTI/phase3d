@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+
+    <!-- 접촉면 z=0 (앰버 마름모) -->
+    <path android:strokeColor="#F5A623" android:strokeWidth="1.2"
+        android:strokeAlpha="0.5" android:fillColor="#00000000"
+        android:pathData="M34,66 L54,76 L74,66 L54,56 Z"/>
+
+    <!-- Approach : 시안 하강 곡선 -->
+    <path android:strokeColor="#3DD4D0" android:strokeWidth="4.5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M36,30 Q48,44 52,58 Q53,64 54,68"/>
+
+    <!-- Sign : 앰버 접촉(z=0 평면 짧은 루프) -->
+    <path android:strokeColor="#F5A623" android:strokeWidth="5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M54,68 Q64,72 70,66 Q72,63 68,62 Q60,64 54,68"/>
+
+    <!-- Depart : 바이올렛 상승 곡선 -->
+    <path android:strokeColor="#8B7FE8" android:strokeWidth="4.5"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M70,66 Q76,50 78,38 Q79,33 79,30"/>
+
+    <!-- 시작 마커(시안 원) : path로 그린 원 (반지름 4, 중심 36,30) -->
+    <path android:fillColor="#3DD4D0"
+        android:pathData="M32,30 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+
+    <!-- 끝 마커(바이올렛 원) : 중심 79,30 -->
+    <path android:fillColor="#8B7FE8"
+        android:pathData="M75,30 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0"/>
+</vector>
