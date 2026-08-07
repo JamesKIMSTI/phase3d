@@ -125,15 +125,9 @@ class MenuActivity : AppCompatActivity() {
         }
 
         /* 클릭 : 카드 루트(view 자체)에 건다 */
-        view.setOnClickListener {
-            if (card.targetActivity != null) {
-                startActivity(Intent(this, card.targetActivity))
-            } else {
-                android.widget.Toast.makeText(
-                    this, "${card.title} — 준비 중입니다", android.widget.Toast.LENGTH_SHORT
-                ).show()
-            }
-        }
+        startActivity(Intent(this, EnrollActivity::class.java))
+        startActivity(Intent(this, VerifyActivity::class.java))
+        startActivity(Intent(this, CalibrationActivity::class.java))
         return view
     }
 }
